@@ -32,6 +32,15 @@ importers:
       eslint:
         specifier: ^9.36.0
         version: 9.38.0
+<<<<<<< HEAD
+=======
+      eslint-config-prettier:
+        specifier: ^10.1.8
+        version: 10.1.8(eslint@9.38.0)
+      eslint-plugin-prettier:
+        specifier: ^5.5.4
+        version: 5.5.4(eslint-config-prettier@10.1.8(eslint@9.38.0))(eslint@9.38.0)(prettier@3.6.2)
+>>>>>>> origin/main
       eslint-plugin-react-hooks:
         specifier: ^5.2.0
         version: 5.2.0(eslint@9.38.0)
@@ -42,7 +51,11 @@ importers:
         specifier: ^16.4.0
         version: 16.4.0
       prettier:
+<<<<<<< HEAD
         specifier: 3.6.2
+=======
+        specifier: ^3.6.2
+>>>>>>> origin/main
         version: 3.6.2
       typescript:
         specifier: ~5.9.3
@@ -254,9 +267,15 @@ packages:
       { integrity: sha512-aw1gNayWpdI/jSYVgzN5pL0cfzU02GT3NBpeT/DXbx1/1x7ZKxFPd9bwrzygx/qiwIQiJ1sw/zD8qY/kRvlGHA== }
     engines: { node: ^18.18.0 || ^20.9.0 || >=21.1.0 }
 
+<<<<<<< HEAD
   "@eslint/config-helpers@0.4.2":
     resolution:
       { integrity: sha512-gBrxN88gOIf3R7ja5K9slwNayVcZgK6SOUORm2uBzTeIEfeVaIhOpCtTox3P6R7o2jLFwLFTLnC7kU/RGcYEgw== }
+=======
+  "@eslint/config-helpers@0.4.1":
+    resolution:
+      { integrity: sha512-csZAzkNhsgwb0I/UAV6/RGFTbiakPCf0ZrGmrIxQpYvGZ00PhTkSnyKNolphgIvmnJeGw6rcGVEXfTzUnFuEvw== }
+>>>>>>> origin/main
     engines: { node: ^18.18.0 || ^20.9.0 || >=21.1.0 }
 
   "@eslint/core@0.16.0":
@@ -264,11 +283,14 @@ packages:
       { integrity: sha512-nmC8/totwobIiFcGkDza3GIKfAw1+hLiYVrh3I1nIomQ8PEr5cxg34jnkmGawul/ep52wGRAcyeDCNtWKSOj4Q== }
     engines: { node: ^18.18.0 || ^20.9.0 || >=21.1.0 }
 
+<<<<<<< HEAD
   "@eslint/core@0.17.0":
     resolution:
       { integrity: sha512-yL/sLrpmtDaFEiUj1osRP4TI2MDz1AddJL+jZ7KSqvBuliN4xqYY54IfdN8qD8Toa6g1iloph1fxQNkjOxrrpQ== }
     engines: { node: ^18.18.0 || ^20.9.0 || >=21.1.0 }
 
+=======
+>>>>>>> origin/main
   "@eslint/eslintrc@3.3.1":
     resolution:
       { integrity: sha512-gtF186CXhIl1p4pJNGZw8Yc6RlshoePRvE0X91oPGb3vZ8pM3qOS9W9NGPat9LziaBV7XrJWGylNQXkGcnM3IQ== }
@@ -284,9 +306,15 @@ packages:
       { integrity: sha512-VtAOaymWVfZcmZbp6E2mympDIHvyjXs/12LqWYjVw6qjrfF+VK+fyG33kChz3nnK+SU5/NeHOqrTEHS8sXO3OA== }
     engines: { node: ^18.18.0 || ^20.9.0 || >=21.1.0 }
 
+<<<<<<< HEAD
   "@eslint/plugin-kit@0.4.1":
     resolution:
       { integrity: sha512-43/qtrDUokr7LJqoF2c3+RInu/t4zfrpYdoSDfYyhg52rwLV6TnOvdG4fXm7IkSB3wErkcmJS9iEhjVtOSEjjA== }
+=======
+  "@eslint/plugin-kit@0.4.0":
+    resolution:
+      { integrity: sha512-sB5uyeq+dwCWyPi31B2gQlVlo+j5brPlWx4yZBrEaRo/nhdDE8Xke1gsGgtiBdaBTxuTkceLVuVt/pclrasb0A== }
+>>>>>>> origin/main
     engines: { node: ^18.18.0 || ^20.9.0 || >=21.1.0 }
 
   "@humanfs/core@0.19.1":
@@ -324,6 +352,14 @@ packages:
       { integrity: sha512-oGB+UxlgWcgQkgwo8GcEGwemoTFt3FIO9ababBmaGwXIoBKZ+GTy0pP185beGg7Llih/NSHSV2XAs1lnznocSg== }
     engines: { node: ">= 8" }
 
+<<<<<<< HEAD
+=======
+  "@pkgr/core@0.2.9":
+    resolution:
+      { integrity: sha512-QNqXyfVS2wm9hweSYD2O7F0G06uurj9kZ96TRQE5Y9hU7+tgdZwIkbAKc5Ocy1HxEY2kuDQa6cQ1WRs/O5LFKA== }
+    engines: { node: ^12.20.0 || ^14.18.0 || >=16.0.0 }
+
+>>>>>>> origin/main
   "@rolldown/pluginutils@1.0.0-beta.43":
     resolution:
       { integrity: sha512-5Uxg7fQUCmfhax7FJke2+8B6cqgeUJUD9o2uXIKXhD+mG0mL6NObmVoi9wXEU1tY89mZKgAYA6fTbftx3q2ZPQ== }
@@ -745,6 +781,31 @@ packages:
       { integrity: sha512-TtpcNJ3XAzx3Gq8sWRzJaVajRs0uVxA2YAkdb1jm2YkPz4G6egUFAyA3n5vtEIZefPk5Wa4UXbKuS5fKkJWdgA== }
     engines: { node: ">=10" }
 
+<<<<<<< HEAD
+=======
+  eslint-config-prettier@10.1.8:
+    resolution:
+      { integrity: sha512-82GZUjRS0p/jganf6q1rEO25VSoHH0hKPCTrgillPjdI/3bgBhAE1QzHrHTizjpRvy6pGAvKjDJtk2pF9NDq8w== }
+    hasBin: true
+    peerDependencies:
+      eslint: ">=7.0.0"
+
+  eslint-plugin-prettier@5.5.4:
+    resolution:
+      { integrity: sha512-swNtI95SToIz05YINMA6Ox5R057IMAmWZ26GqPxusAp1TZzj+IdY9tXNWWD3vkF/wEqydCONcwjTFpxybBqZsg== }
+    engines: { node: ^14.18.0 || >=16.0.0 }
+    peerDependencies:
+      "@types/eslint": ">=8.0.0"
+      eslint: ">=8.0.0"
+      eslint-config-prettier: ">= 7.0.0 <10.0.0 || >=10.1.0"
+      prettier: ">=3.0.0"
+    peerDependenciesMeta:
+      "@types/eslint":
+        optional: true
+      eslint-config-prettier:
+        optional: true
+
+>>>>>>> origin/main
   eslint-plugin-react-hooks@5.2.0:
     resolution:
       { integrity: sha512-+f15FfK64YQwZdJNELETdn5ibXEUQmW1DZL6KXhNnc2heoy/sg9VJJeT7n8TlMWouzWqSWavFkIhHyIbIAEapg== }
@@ -813,6 +874,13 @@ packages:
     resolution:
       { integrity: sha512-f3qQ9oQy9j2AhBe/H9VC91wLmKBCCU/gDOnKNAYG5hswO7BLKj09Hc5HYNz9cGI++xlpDCIgDaitVs03ATR84Q== }
 
+<<<<<<< HEAD
+=======
+  fast-diff@1.3.0:
+    resolution:
+      { integrity: sha512-VxPP4NqbUjj6MaAOafWeUn2cXWLcCtljklUtZf0Ind4XQ+QPtmA0b18zZy0jIQx+ExRVCR/ZQpBmik5lXshNsw== }
+
+>>>>>>> origin/main
   fast-glob@3.3.3:
     resolution:
       { integrity: sha512-7MptL8U0cqcFdzIzwOTHoilX9x5BrNqye7Z/LuC7kCMRio1EMSyqRK3BEAUD7sXRq4iT4AzTVuZdhgQ2TCvYLg== }
@@ -1060,6 +1128,14 @@ packages:
       { integrity: sha512-vkcDPrRZo1QZLbn5RLGPpg/WmIQ65qoWWhcGKf/b5eplkkarX0m9z8ppCat4mlOqUsWpyNuYgO3VRyrYHSzX5g== }
     engines: { node: ">= 0.8.0" }
 
+<<<<<<< HEAD
+=======
+  prettier-linter-helpers@1.0.0:
+    resolution:
+      { integrity: sha512-GbK2cP9nraSSUF9N2XwUwqfzlAFlMNYYl+ShE/V+H8a9uNl/oUqB1w2EL54Jh0OlyRSd8RfWYJ3coVS4TROP2w== }
+    engines: { node: ">=6.0.0" }
+
+>>>>>>> origin/main
   prettier@3.6.2:
     resolution:
       { integrity: sha512-I7AIg5boAr5R0FFtJ6rCfD+LFsWHp81dolrFD8S79U9tb8Az2nGrJncnMSnys+bpQJfRUzqs9hnA81OAA3hCuQ== }
@@ -1141,6 +1217,14 @@ packages:
       { integrity: sha512-qpCAvRl9stuOHveKsn7HncJRvv501qIacKzQlO/+Lwxc9+0q2wLyv4Dfvt80/DPn2pqOBsJdDiogXGR9+OvwRw== }
     engines: { node: ">=8" }
 
+<<<<<<< HEAD
+=======
+  synckit@0.11.11:
+    resolution:
+      { integrity: sha512-MeQTA1r0litLUf0Rp/iisCaL8761lKAZHaimlbGK4j0HysC4PLfqygQj9srcs0m2RdtDYnF8UuYyKpbjHYp7Jw== }
+    engines: { node: ^14.18.0 || >=16.0.0 }
+
+>>>>>>> origin/main
   tinyglobby@0.2.15:
     resolution:
       { integrity: sha512-j2Zq4NyQYG5XMST4cbs02Ak8iJUdxRM0XI5QyxXuZOzKOINmWurp3smXu3y5wDcJrptwpSjgXHzIQxR0omXljQ== }
@@ -1336,18 +1420,27 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
+<<<<<<< HEAD
   "@eslint/config-helpers@0.4.2":
     dependencies:
       "@eslint/core": 0.17.0
+=======
+  "@eslint/config-helpers@0.4.1":
+    dependencies:
+      "@eslint/core": 0.16.0
+>>>>>>> origin/main
 
   "@eslint/core@0.16.0":
     dependencies:
       "@types/json-schema": 7.0.15
 
+<<<<<<< HEAD
   "@eslint/core@0.17.0":
     dependencies:
       "@types/json-schema": 7.0.15
 
+=======
+>>>>>>> origin/main
   "@eslint/eslintrc@3.3.1":
     dependencies:
       ajv: 6.12.6
@@ -1366,9 +1459,15 @@ snapshots:
 
   "@eslint/object-schema@2.1.7": {}
 
+<<<<<<< HEAD
   "@eslint/plugin-kit@0.4.1":
     dependencies:
       "@eslint/core": 0.17.0
+=======
+  "@eslint/plugin-kit@0.4.0":
+    dependencies:
+      "@eslint/core": 0.16.0
+>>>>>>> origin/main
       levn: 0.4.1
 
   "@humanfs/core@0.19.1": {}
@@ -1394,6 +1493,11 @@ snapshots:
       "@nodelib/fs.scandir": 2.1.5
       fastq: 1.19.1
 
+<<<<<<< HEAD
+=======
+  "@pkgr/core@0.2.9": {}
+
+>>>>>>> origin/main
   "@rolldown/pluginutils@1.0.0-beta.43": {}
 
   "@rollup/rollup-android-arm-eabi@4.52.5":
@@ -1725,6 +1829,22 @@ snapshots:
 
   escape-string-regexp@4.0.0: {}
 
+<<<<<<< HEAD
+=======
+  eslint-config-prettier@10.1.8(eslint@9.38.0):
+    dependencies:
+      eslint: 9.38.0
+
+  eslint-plugin-prettier@5.5.4(eslint-config-prettier@10.1.8(eslint@9.38.0))(eslint@9.38.0)(prettier@3.6.2):
+    dependencies:
+      eslint: 9.38.0
+      prettier: 3.6.2
+      prettier-linter-helpers: 1.0.0
+      synckit: 0.11.11
+    optionalDependencies:
+      eslint-config-prettier: 10.1.8(eslint@9.38.0)
+
+>>>>>>> origin/main
   eslint-plugin-react-hooks@5.2.0(eslint@9.38.0):
     dependencies:
       eslint: 9.38.0
@@ -1747,11 +1867,19 @@ snapshots:
       "@eslint-community/eslint-utils": 4.9.0(eslint@9.38.0)
       "@eslint-community/regexpp": 4.12.2
       "@eslint/config-array": 0.21.1
+<<<<<<< HEAD
       "@eslint/config-helpers": 0.4.2
       "@eslint/core": 0.16.0
       "@eslint/eslintrc": 3.3.1
       "@eslint/js": 9.38.0
       "@eslint/plugin-kit": 0.4.1
+=======
+      "@eslint/config-helpers": 0.4.1
+      "@eslint/core": 0.16.0
+      "@eslint/eslintrc": 3.3.1
+      "@eslint/js": 9.38.0
+      "@eslint/plugin-kit": 0.4.0
+>>>>>>> origin/main
       "@humanfs/node": 0.16.7
       "@humanwhocodes/module-importer": 1.0.1
       "@humanwhocodes/retry": 0.4.3
@@ -1801,6 +1929,11 @@ snapshots:
 
   fast-deep-equal@3.1.3: {}
 
+<<<<<<< HEAD
+=======
+  fast-diff@1.3.0: {}
+
+>>>>>>> origin/main
   fast-glob@3.3.3:
     dependencies:
       "@nodelib/fs.stat": 2.0.5
@@ -1966,6 +2099,13 @@ snapshots:
 
   prelude-ls@1.2.1: {}
 
+<<<<<<< HEAD
+=======
+  prettier-linter-helpers@1.0.0:
+    dependencies:
+      fast-diff: 1.3.0
+
+>>>>>>> origin/main
   prettier@3.6.2: {}
 
   punycode@2.3.1: {}
@@ -2033,6 +2173,13 @@ snapshots:
     dependencies:
       has-flag: 4.0.0
 
+<<<<<<< HEAD
+=======
+  synckit@0.11.11:
+    dependencies:
+      "@pkgr/core": 0.2.9
+
+>>>>>>> origin/main
   tinyglobby@0.2.15:
     dependencies:
       fdir: 6.5.0(picomatch@4.0.3)

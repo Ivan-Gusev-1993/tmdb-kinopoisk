@@ -71,3 +71,8 @@ export default defineConfig([
   },
 ])
 ```
+<<<<<<< HEAD
+=======
+
+# tmdb-kinopoisk
+>>>>>>> origin/main
