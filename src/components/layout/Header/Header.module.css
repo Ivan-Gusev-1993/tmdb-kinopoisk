@@ -2,10 +2,15 @@
   padding: 15px;
   background-color: darkslateblue;
   display: flex;
+  justify-content: space-around;
 }
 
 .title {
   margin: 0;
   padding: 10px;
   font-size: 1.5rem;
+}
+
+.img{
+  max-height: 48px;
 }
